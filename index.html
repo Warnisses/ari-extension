@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ARI – Full-Size Image Downloader</title>
+<meta name="description" content="A Chrome extension that finds the full-size versions of images on a page and saves them, individually or as one ZIP.">
+<style>
+  :root { --bg:#f6f7f9; --card:#fff; --text:#16181d; --muted:#5b6270; --accent:#2457d6; --border:#d9dde4; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#0f1115; --card:#181b21; --text:#eceef2; --muted:#9aa2b1; --accent:#6f95ff; --border:#2a2f39; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.6 system-ui, "Segoe UI", sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 40px 16px 64px; }
+  h1 { font-size: 28px; margin: 0 0 6px; }
+  h2 { font-size: 18px; margin: 28px 0 6px; }
+  .lead { color: var(--muted); margin: 0 0 20px; }
+  ul { padding-left: 20px; }
+  a { color: var(--accent); }
+  footer { margin-top: 40px; color: var(--muted); font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>ARI – Full-Size Image Downloader</h1>
+  <p class="lead">Thumbnails are tiny. ARI goes looking for the real picture behind each one, then lets you choose what you want and save it all in one go.</p>
+
+  <h2>What it does</h2>
+  <ul>
+    <li>Finds the full-size image behind thumbnails, and the main photo on pages that thumbnails link to.</li>
+    <li>Handles long, endless pages with auto-scroll, limits you control, a live count and a Stop button.</li>
+    <li>Shows the real size of every image. Filter by size and type, hide duplicates, sort.</li>
+    <li>Select with clicks, Shift-click ranges, or Select all. Save as one ZIP or as separate files.</li>
+    <li>Convert WebP and other formats to JPG or PNG. Name files with your own template.</li>
+  </ul>
+
+  <h2>Privacy</h2>
+  <p>No account, no tracking, no analytics. Everything runs in your browser, and the extension only reads a page when you press Scan. Read the <a href="privacy.html">privacy policy</a>.</p>
+
+  <h2>Limits</h2>
+  <p>Works on most pages, not all. Some sites block image access or only serve small versions. If a site does not work, tell me and I will look at it.</p>
+
+  <footer>Support and feedback: <a href="mailto:warnisses211@gmail.com">warnisses211@gmail.com</a></footer>
+</main>
+</body>
+</html>
